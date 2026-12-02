@@ -33,7 +33,7 @@ from .exceptions import (
 from .models import ModelSource, NoteSource
 
 # tiddlywiki 中生成 flashcards JSON 数据的导出模板
-RENDER_TEMPLATE = "$:/plugins/uzvg/TiddlyFlashcards/templates/tf-render-template"
+RENDER_TEMPLATE = "$:/plugins/uzvg/TiddlyFlashcards/templates/anki-export"
 
 # tiddlywiki 导出子进程的超时时间（秒），防止进程卡死挂起 Anki 界面。
 EXPORT_TIMEOUT = 60
